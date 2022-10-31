@@ -34,30 +34,37 @@ So therefore R4C4 can't be a 6.
 
 And by symmetry, R4C4 can't be a 5 either.
 
-And by symmetry, R1C1 can't have 5 or 6 either!!!
+And by symmetry, R1C1 can't have 5 or 6 either!!! **_(This picture was before both candidates were detected)_**
 
 This also shows that Pair covers group is also a generalized version of grouped two string kite.
 
 ![image](https://user-images.githubusercontent.com/58114641/198835259-1206899c-7e3f-4d68-8bf2-75337d576896.png)
 
-There's definitely a name for this too. As you can see, the group is row 1 (or box 1),
-and the "pair" sees all cells containing 4 or 5. It thus "covers" row 1.
+Elimination B actually eliminates all these candidates and more but this is another nice example.
 
-So they can't both be the same number. As before my solver only detects this one number at a time.
+The two cells are like a "pair" in that they can't both be the same number.
+
+In the subtle case below, sometimes only one candidate (5) can be eliminated, instead of both (4 and 5).
+
+More on that later.
 
 ## Elimination B
 
-Again, a pair covers a group. Call the cells of the pair X and Y and the group G
+There is one more condition:
 
-Now, the group has cells seen by X ("GX"), and cells seen by Y ("GY").
+> - These two cells only have candidates **A** and **B**
+> - The two cells see ALL cells in the group that have **A**
+> - _The two cells see ALL cells in the group that have **B**_
+> - The two cells are not in the group
 
-If a cell in the group is not covered by X (a GX) then it must be covered by Y (a GY)
+Call the two cells X and Y.
 
-Let "Z" be another cell that sees X and all GX (and is not X or Y or in G)
+The group has cells seen by X ("GX") and cells seen by Y ("GY").
+
+Let "Z" be another cell that sees X and all of GX (and is not X or Y or in G)
 
 Then A and B can be eliminated from Z.
 
-**Note that this case only applies when both A and B are covered in the group.**
 
 ---
 
@@ -66,13 +73,17 @@ which eliminates all cells from Y, a contradiction.
 
 ### Examples
 
-These images have both types of eliminations
+(The next two images have both types of eliminations.)
 
 ![image](https://user-images.githubusercontent.com/58114641/198836163-25426ffd-4594-49fb-b468-e691b8f218cc.png)
 
+This example is special because only 4 is eliminated.
+
 ![image](https://user-images.githubusercontent.com/58114641/198836118-4ef0f2a6-e396-4406-9702-1fb625a5d34b.png)
 
-This last one has only Type B Eliminations
+And this is because the two cells CAN be the same number. They can both be 4. But they *can't* both be 5.
+
+This third example just shows that the concept of "group" applies to rows and columns as well.
 
 ![image](https://user-images.githubusercontent.com/58114641/198836060-e8b5e1c5-8d66-4461-941f-fbbe6fe201e8.png)
 
