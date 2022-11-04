@@ -22,6 +22,8 @@ Then, **B** can be eliminated from all cells that see those two cells
 
 (Pictures are as if only this type of elimination was detected)
 
+#### Example 1
+
 ![Almost canonical two string kite](https://user-images.githubusercontent.com/58114641/198769531-2dd1367e-b607-4bdd-8215-750cd886742e.png)
 
 For example, here the group is box 1, and the two cells are R4C1 and R1C4
@@ -32,15 +34,17 @@ Therefore, if both of the two cells were 5, then box 1 wouldn't have a 5.
 
 So therefore R4C4 can't be a 6.
 
-And by symmetry, R4C4 can't be a 5 either.
+But this picture is outdated, by symmetry, R4C4 can't be a 5 either.
 
-And by symmetry, R1C1 can't have 5 or 6 either!!! **_(This picture was before both candidates were detected)_**
+And by symmetry, R1C1 can't have 5 or 6 either!!!
 
 This also shows that Pair covers group is also a generalized version of grouped two string kite.
 
+#### Example 2
+
 ![image](https://user-images.githubusercontent.com/58114641/198835259-1206899c-7e3f-4d68-8bf2-75337d576896.png)
 
-Elimination B actually eliminates all these candidates and more but this is another nice example.
+Elimination B actually eliminates all these candidates and more.
 
 The two cells are like a "pair" in that they can't both be the same number.
 
@@ -64,7 +68,6 @@ The group has cells seen by X ("GX") and cells seen by Y ("GY").
 Let "Z" be another cell that sees X and all of GX (and is not X or Y or in G)
 
 Then A and B can be eliminated from Z.
-
 
 ---
 
@@ -94,4 +97,5 @@ Sometimes extra cells are highlighted when they don't need to be.
 
 For example, here my solver detects this pattern in both row 7 and box 7.
 
-So both of the 3s become highlighted even though they don't need to be.
+Now, the 3s don't have to be highlighted, but my solver currently counts all cells in G that
+don't have either A or B.
