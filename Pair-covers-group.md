@@ -20,7 +20,7 @@ Then, **B** can be eliminated from all cells that see those two cells
 
 ### Examples
 
-(Pictures are as if only this type of elimination was detected)
+(Examples are as if only Elimination A is detected)
 
 #### Example 1
 
@@ -34,11 +34,11 @@ Therefore, if both of the two cells were 5, then box 1 wouldn't have a 5.
 
 So therefore R4C4 can't be a 6.
 
-But this picture is outdated, by symmetry, R4C4 can't be a 5 either.
+This picture is outdated; by symmetry, R4C4 can't be a 5 either.
 
 And by symmetry, R1C1 can't have 5 or 6 either!!!
 
-This also shows that Pair covers group is also a generalized version of grouped two string kite.
+This example also shows that Pair covers group is a generalized version of grouped two string kite.
 
 #### Example 2
 
