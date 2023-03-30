@@ -80,7 +80,7 @@ And when Z sees all of GXB, B can be removed from Z.
 
 ### Elimination C:
 
-The extra condition is removed.
+The extra condition is replaced with **X sees Y**.
 
 **X sees Y** and Z, Z sees GXA.
 
