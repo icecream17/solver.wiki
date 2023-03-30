@@ -65,14 +65,28 @@ Call the two cells X and Y.
 
 The group has cells seen by X ("GX") and cells seen by Y ("GY").
 
-Let "Z" be another cell that sees X and all of GX (and is not X or Y or in G)
+Within GX and GY, there are cells that have A ("GXA") and cells that have B ("GXB").
 
-Then A and B can be eliminated from Z.
+Now, let "Z" be another cell not in the group that sees X.
 
----
+- Z sees all of GXA
+    - If Z = A, then GXA does not have A; GY has A. (Condition 2)
+    - If Z = A, then X would be B; GY would have B. (Condition 3)
+    - This eliminates all cells from Y, a contradiction
 
-Say Z was A or B. Then X and Z form a pair that forces GY to contain both A and B,
-which eliminates all cells from Y, a contradiction.
+So when Z sees all of GXA, A can be removed from Z.
+
+And when Z sees all of GXB, B can be removed from Z.
+
+### Elimination C:
+
+The extra condition is removed.
+
+**X sees Y** and Z, Z sees GXA.
+
+Z = A -> X = B -> Y = A, but also GY = A (Condition 2), contradiction.
+
+No examples yet.
 
 ### Examples
 
